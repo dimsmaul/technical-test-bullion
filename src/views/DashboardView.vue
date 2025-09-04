@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { userListApi } from "@/api/dashboard.api";
 import { useQuery } from "@tanstack/vue-query";
 
-const pages = ref(1);
+const pages = ref(0);
 
 const { data, isLoading, isFetching } = useQuery({
   queryKey: ["userList", pages.value],
